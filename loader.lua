@@ -8,7 +8,7 @@ local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
 local isMobile = UserInputService.TouchEnabled and not UserInputService.MouseEnabled
 
 local screenGui = Instance.new("ScreenGui")
-screenGui.Name = "ZeroHub"
+screenGui.Name = "UnAlive Hub"
 screenGui.ResetOnSpawn = false
 screenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 
@@ -109,7 +109,7 @@ local titleLabel = Instance.new("TextLabel")
 titleLabel.Size = UDim2.new(0, 110, 0, 18)
 titleLabel.Position = UDim2.new(0, 48, 0, 8)
 titleLabel.BackgroundTransparency = 1
-titleLabel.Text = "ZERO HUB"
+titleLabel.Text = "UnAlive HUB"
 titleLabel.TextColor3 = Color3.fromRGB(180, 180, 210)
 titleLabel.TextScaled = false
 titleLabel.TextSize = isMobile and 12 or 13
@@ -375,7 +375,7 @@ local madeByLabel = Instance.new("TextLabel")
 madeByLabel.Size = UDim2.new(1, 0, 0, 14)
 madeByLabel.Position = UDim2.new(0, 0, 0, 4)
 madeByLabel.BackgroundTransparency = 1
-madeByLabel.Text = "Made By Zero"
+madeByLabel.Text = "Made By 1MM0R74L"
 madeByLabel.TextColor3 = Color3.fromRGB(65, 65, 95)
 madeByLabel.TextScaled = false
 madeByLabel.TextSize = isMobile and 9 or 10
